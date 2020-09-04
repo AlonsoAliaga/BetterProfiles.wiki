@@ -1,10 +1,10 @@
 + [Home](https://github.com/AlonsoAliaga/BetterProfiles/wiki)
-+ [Resource](https://www.spigotmc.org/resources/X/)
++ [Resource](https://www.spigotmc.org/resources/83529/)
 ## Getting started
 + [Commands](https://github.com/AlonsoAliaga/BetterProfiles/wiki/Commands)
 + [Create new items](https://github.com/AlonsoAliaga/BetterProfiles/wiki/Create-new-items)
 ## Features
-+ [Features list](https://www.spigotmc.org/resources/X/)
++ [Features list](https://www.spigotmc.org/resources/83529/)
 ## Plugin stats
 + [bStats](https://bstats.org/plugin/bukkit/BetterProfiles/8746)
 ## Developer API
