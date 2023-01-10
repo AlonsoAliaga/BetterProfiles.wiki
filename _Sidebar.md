@@ -4,6 +4,7 @@
 + [Commands](https://github.com/AlonsoAliaga/BetterProfiles/wiki/Commands)
 + [Create new items](https://github.com/AlonsoAliaga/BetterProfiles/wiki/Create-new-items)
 + [Placeholders](https://github.com/AlonsoAliaga/BetterProfiles/wiki/Placeholders)
++ [Command modifiers](https://github.com/AlonsoAliaga/BetterProfiles/wiki/Command-modifiers)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/83529/)
 ## Plugin stats
