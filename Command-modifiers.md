@@ -110,4 +110,5 @@ You need to create the book using [this generator](https://minecraft.tools/en/bo
 
 :warning: Requires NBTAPI in all versions and ProtocolLib for 1.8.8 - 1.13.x :warning:\
 **Example:** `[BOOK]defaultbook.txt`
-## ⚠️ To disable the command set it to "none" (Only applies for "Close" and "Close-colors" [in Pro version])
+
+# ⚠️ [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) is pending to be released on GitHub. ⚠️
