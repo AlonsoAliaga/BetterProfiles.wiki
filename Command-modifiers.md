@@ -88,7 +88,7 @@ You can create the json message using [this generator](https://minecraft.tools/e
 ### [BUNGEE_PLAYER_CHAT]
 - Make player chat in bungeecord level. Format: `[BUNGEE_PLAYER_CHAT]message`\
 :warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
-**Example:** `[BUNGEE_PLAYER_CHAT]&6This is a message in bungee!``
+**Example:** `[BUNGEE_PLAYER_CHAT]&6This is a message in bungee!`
 ### [BUNGEE_PLAYER_COMMAND]
 - Make player execute a command in bungeecord level. Format: `[BUNGEE_PLAYER_COMMAND]command`\
 Useful if you want player to execute a command not available in spigot, but in bungeecord.\
