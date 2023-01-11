@@ -42,12 +42,15 @@ Not recommended to use slash, use [PLAYER] instead.
 - Broadcast message for all players in player world.
 ### [SOUND]
 - Send sound to the player. Format: `[SOUND]THE_SOUND,volume,pitch`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
 **Example:** `[SOUND]LEVEL_UP,1,1`
 ### [SOUND_BROADCAST]
 - Send sound to all online players. Format: `[SOUND]THE_SOUND,volume,pitch`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
 **Example:** `[SOUND]LEVEL_UP,1,1`
 ### [SOUND_WORLD_BROADCAST]
 - Send sound to all players in player's world. Format: `[SOUND]THE_SOUND,volume,pitch`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
 **Example:** `[SOUND]LEVEL_UP,1,1`
 ### [TITLE]
 - Send a title/subtitle to the player. Format: `[TITLE]title<SEPARATOR>subtitle`\
@@ -71,7 +74,7 @@ Not recommended to use slash, use [PLAYER] instead.
 - Spawns a firework with custom effects. Format: `[FIREWORK]TYPE:COLOR:FADE_COLOR:flicker?:trail?`\
 You can add many effects adding `|` and repeating the format. To modify power and delay\
 you can add `power=AMOUNT` and `delay=AMOUNT`\
-Effect types can be grabbed from [this site](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). Some may be different in other versions.\
+Effect types can be grabbed from [this site](https://alonsoaliaga.com/fireworkeffects). Some may be different in other versions.\
 **Example:** `[FIREWORK]CREEPER:GREEN:RED:true:true|STAR:YELLOW:RED:true:true|power=1|delay=5`
 ### [JSON]
 - Send json message to the player. Format: `[JSON]theJSONmessage`\
@@ -93,7 +96,7 @@ You can create the json message using [this generator](https://minecraft.tools/e
 - Make player execute a command in bungeecord level. Format: `[BUNGEE_PLAYER_COMMAND]command`\
 Useful if you want player to execute a command not available in spigot, but in bungeecord.\
 :warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
-**Example:** `[BUNGEE_PLAYER_COMMAND]LEVEL_UP,1,1`
+**Example:** `[BUNGEE_PLAYER_COMMAND]glist`
 ### [BUNGEE_CONSOLE]
 - Execute a command in bungeecord server. Format: `[BUNGEE_CONSOLE]command`\
 :warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
