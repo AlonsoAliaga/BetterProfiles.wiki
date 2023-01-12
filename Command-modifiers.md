@@ -132,4 +132,4 @@ You need to create the book using [this generator](https://minecraft.tools/en/bo
 :warning: Requires NBTAPI in all versions and ProtocolLib for 1.8.8 - 1.13.x :warning:\
 **Example:** `[BOOK]defaultbook.txt`
 
-# ⚠️ [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) is pending to be released on GitHub. ⚠️
+# ⚠️ [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee/releases) can be downloaded only on Github. (At least for now) ⚠️
