@@ -113,6 +113,12 @@ Useful if you want player to execute a command not available in spigot, but in b
 - Execute a command in bungeecord server. Format: `[BUNGEE_CONSOLE]command`\
 :warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
 **Example:** `[BUNGEE_CONSOLE]alert This is a console command from spigot!`
+### [CLOSE_INVENTORY]
+- Makes player close current inventory. Format: `[CLOSE_INVENTORY]`\
+**Example:** `[CLOSE_INVENTORY]`
+### [LEAVE_VEHICLE]
+- Makes player leave current vehicle. Format: `[LEAVE_VEHICLE]`\
+**Example:** `[LEAVE_VEHICLE]`
 ### [BOOK]
 - Opens a book for the player. Format: `[BOOK]nameofthebook.txt`\
 You need to create the book using [this generator](https://minecraft.tools/en/book.php) and follow steps below.\
